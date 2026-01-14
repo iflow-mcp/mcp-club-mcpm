@@ -1,5 +1,5 @@
 {
-  "name": "@mcpm/cli",
+  "name": "@iflow-mcp/mcp-club-mcpm",
   "version": "1.6.3",
   "description": "Your MCP CLI Manager. Helps you install/remove/search your MCP projects. You can also manage your MCP in Claude App with natural language.",
   "main": "lib/cli.js",
@@ -91,7 +91,7 @@
     "prettier": "^2.2.1",
     "ts-jest": "^27.1.5",
     "tsx": "^4.7.0",
-    "typescript": "^4.9.5"
+    "typescript": "^5.3.3"
   },
   "config": {
     "commitizen": {
